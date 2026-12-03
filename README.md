@@ -27,5 +27,5 @@ A responsive personal portfolio website built using HTML5 and CSS3 to showcase m
 
 ## Links
 
-* **Live Website:** [View Live Website] 
+* **Live Website:** [View Live Website] https://anshika-2026.github.io/WEB-DEV-Assignment-1/assignment1%20-%20Copy/
 
